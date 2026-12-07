@@ -1,0 +1,24 @@
+<!--
+  Docker tile styled to match skills.syvixor.com icons (256x256, rx=40, dark/light aware).
+  Same 48x48 size as a single-icon API response (?i=<name>), so every tile in the README
+  wraps at the same size on narrow screens; the gap between tiles comes from the README.
+  Uses the current Docker symbol and its approved colorways: Zero (#FFFDFA) on the dark tile,
+  Ether (#101010) on the light tile, close to the brand's "Zero on Ink" and "Ether on Canvas".
+  Mark: https://www.docker.com/app/uploads/brand/logo/docker-mark-ether.svg
+  Brand: https://www.docker.com/company/newsroom/media-resources/
+-->
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" id="docker">
+<title>Docker</title>
+<style>
+#docker .tile { fill: #15191C }
+#docker .mark { fill: #FFFDFA }
+@media (prefers-color-scheme: light) {
+  #docker .tile { fill: #F4F2ED }
+  #docker .mark { fill: #101010 }
+}
+</style>
+<rect class="tile" width="256" height="256" rx="40" fill="#15191C"/>
+<svg x="44" y="77.4" width="168" height="101.3" viewBox="0 0 1251.74 754.67">
+<path class="mark" fill="#FFFDFA" d="m1077.76 0c-75.81 0-137.27 61.46-137.27 137.27-.01-75.81-61.47-137.27-137.28-137.27h-173.98v110.51c0 84.77 68.72 153.49 153.49 153.49h86.97v82.26h-84.37c-131.59 0-238.28-106.66-238.28-238.25v-108.01h-323.58c-123.42 0-223.46 100.03-223.46 223.43v307.8c0 123.4 100.04 223.43 223.46 223.43h561.87c123.42 0 223.46-100.03 223.46-223.43v-267.23h89.46c84.77 0 153.49-68.72 153.49-153.49v-110.51z"/>
+</svg>
+</svg>
