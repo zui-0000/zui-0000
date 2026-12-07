@@ -1,12 +1,12 @@
 <!--
   Void tile styled to match skills.syvixor.com icons (256x256, rx=40, dark/light aware).
-  The viewBox starts at x=-44 so the tile carries the same 44-unit left gap the API uses
-  between tiles; placed right after the previous image, the spacing lines up exactly.
+  Same 48x48 size as a single-icon API response (?i=<name>), so every tile in the README
+  wraps at the same size on narrow screens; the gap between tiles comes from the README.
   The official mark is a near-black sphere, so a faint ring is drawn on the dark tile
   to keep its outline visible; the light tile does not need it.
   Mark: https://github.com/voidzero-dev/void/blob/main/docs/public/icon.svg (MIT)
 -->
-<svg width="56.25" height="48" viewBox="-44 0 300 256" fill="none" xmlns="http://www.w3.org/2000/svg" id="void">
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" id="void">
 <title>Void</title>
 <style>
 #void .tile { fill: #15191C }
